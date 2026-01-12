@@ -1,0 +1,141 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ===============================
+   ROOT – FULL SCREEN FIX
+   =============================== */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+}
+
+/* ===============================
+   APP LAYOUT
+   =============================== */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ===============================
+   HEADER
+   =============================== */
+.app-header {
+  background: linear-gradient(90deg, #1f2937, #111827);
+  color: #ffffff;
+  padding: 22px 40px;
+  text-align: center;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.app-header p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+/* ===============================
+   MAIN CONTENT – FULL WIDTH
+   =============================== */
+.app-content {
+  flex: 1;
+  width: 100%;
+  padding: 30px 40px;
+}
+
+/* Section Divider */
+.app-content hr {
+  margin: 50px 0;
+  border: none;
+  height: 1px;
+  background-color: #d1d5db;
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+.app-footer {
+  background-color: #1f2937;
+  color: #d1d5db;
+  text-align: center;
+  padding: 16px;
+  font-size: 14px;
+}
+
+/* ===============================
+   BUTTONS (GLOBAL)
+   =============================== */
+button {
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* ===============================
+   TABLE STYLING
+   =============================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: #ffffff;
+}
+
+table th {
+  background-color: #f3f4f6;
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+  color: #374151;
+}
+
+table td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+table tr:hover {
+  background-color: #f9fafb;
+}
+
+/* ===============================
+   CARD BASE (DASHBOARD SUPPORT)
+   =============================== */
+.card {
+  padding: 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: white;
+}
+
+/* ===============================
+   REMOVE VITE DEMO STYLES
+   =============================== */
+.logo,
+.read-the-docs {
+  display: none;
+}

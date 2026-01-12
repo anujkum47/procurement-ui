@@ -1,0 +1,191 @@
+/* =========================
+   Vendor Card (Main Box)
+========================= */
+.vendor-card {
+  background: linear-gradient(180deg, #020617, #020617);
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 1100px;
+  margin: auto;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+}
+
+/* =========================
+   Add Vendor Toggle Bar
+========================= */
+.add-vendor-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.add-vendor-toggle {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  border: none;
+  color: #020617;
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(56, 189, 248, 0.4);
+  transition: all 0.25s ease;
+}
+
+.add-vendor-toggle:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* =========================
+   Header
+========================= */
+.vendor-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.vendor-card-header h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.vendor-count {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 14px;
+  color: #38bdf8;
+  border: 1px solid #334155;
+}
+
+/* =========================
+   Search Bar
+========================= */
+.vendor-search {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 22px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background-color: #020617;
+  color: #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+.vendor-search::placeholder {
+  color: #94a3b8;
+}
+
+.vendor-search:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.5);
+}
+
+/* =========================
+   Table
+========================= */
+.vendor-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #020617;
+}
+
+.vendor-table th {
+  background-color: #1e293b;
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #e5e7eb;
+  border-bottom: 1px solid #334155;
+}
+
+.vendor-table td {
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+  color: #e5e7eb;
+  border-bottom: 1px solid #1e293b;
+}
+
+.vendor-table tr:last-child td {
+  border-bottom: none;
+}
+
+.vendor-table tr:hover {
+  background-color: #0f172a;
+  transition: background 0.25s ease;
+}
+
+/* =========================
+   Vendor Name Highlight
+========================= */
+.vendor-name {
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+/* =========================
+   ID Badge
+========================= */
+.badge {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #020617;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* =========================
+   Delete Button
+========================= */
+.delete-btn {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: #ffffff;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 6px 15px rgba(239, 68, 68, 0.35);
+  transition: all 0.25s ease;
+}
+
+.delete-btn:hover {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+  transform: translateY(-1px);
+}
+
+/* =========================
+   Info States
+========================= */
+.info {
+  text-align: center;
+  margin: 25px 0;
+  font-size: 16px;
+}
+
+.loading {
+  color: #38bdf8;
+}
+
+.error {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.empty {
+  color: #94a3b8;
+}
